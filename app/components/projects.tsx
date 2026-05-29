@@ -22,13 +22,49 @@ export default function Projects() {
   const scale = useTransform(scrollYProgress, [0, 0.2, 0.8, 1], [0.95, 1, 1, 0.95])
   const y = useTransform(scrollYProgress, [0, 0.2, 0.8, 1], [50, 0, 0, 50])
 
-  const categories = ["all", "machine learning", "web"]
+  const categories = ["all", "machine learning", "web", "desktop app", "fun"]
 
   const GitHubIcon = GitHub.src
 
   const projects = [
     {
       id: 1,
+      title: "Unsupervised Self-training for Sentiment Analysis on Code-Switched Text",
+      category: "machine learning",
+      image: "/unsupervised_sa.png",
+      year: "2026",
+      description: "Research project investigating self-training and semi-supervised approaches for sentiment analysis on code-switched text. Built multilingual transformer-based pipelines and achieved measurable gains in limited-label settings. Code and co-authored paper available below.",
+      links: {
+        demo: "/Final_Report.pdf",
+        github: "https://github.com/juzieeheyhey/unsupervised_sa.git",
+      }
+    },
+    {
+      id: 2,
+      title: "Multi-Agent LLM Customer Service Simulation",
+      category: "machine learning",
+      image: "/multi_agent.png",
+      year: "2025",
+      description: "Designed and evaluated multi-agent LLM systems for customer service workflows, creating automated benchmarks for task completion, policy adherence, and hallucination rates. Code and paper available below.",
+      links: {
+        demo: "/CSR_paper.pdf",
+        github: "https://github.com/juzieeheyhey/csr-simulation.git",
+      }
+    },
+    {
+      id: 3,
+      title: "FocusPet Electron App",
+      category: "desktop app",
+      image: "/focuspet.png",
+      year: "2025",
+      description: "Built FocusPet in a team of three, combining MediaPipe-based attention tracking, an Electron desktop app, and a Chrome extension to help users monitor focus and reduce distractions. Code and demo available below.",
+      links: {
+        demo: "/focuspet-demo.mp4",
+        github: "https://github.com/juzieeheyhey/focuspet.git",
+      }
+    },
+    {
+      id: 4,
       title: "Language Detection with BERT",
       category: "machine learning",
       image: "/language-detection.png",
@@ -39,7 +75,7 @@ export default function Projects() {
       }
     },
     {
-      id: 2,
+      id: 5,
       title: "NOTO reproduction",
       category: "machine learning",
       image: "/noto.png",
@@ -50,7 +86,7 @@ export default function Projects() {
       }
     },
     {
-      id: 3,
+      id: 6,
       title: "Alzheimer's Diagnosis Predictions",
       category: "machine learning",
       image: "/alzheimer-diagnosis.png",
@@ -62,7 +98,7 @@ export default function Projects() {
       },
     },
     {
-      id: 4,
+      id: 7,
       title: "FoodByte",
       category: "web",
       image: "/foodbyte.png",
@@ -75,7 +111,7 @@ export default function Projects() {
       },
     },
     {
-      id: 5,
+      id: 8,
       title: "Spark! Bites Web App",
       category: "web",
       image: "/sparkbites.png",
@@ -86,6 +122,19 @@ export default function Projects() {
         github: "https://github.com/juzieeheyhey/web-development-project.git",
       },
     },
+    {
+      id: 9,
+      title: "语路 (Yǔlù)",
+      category: "fun",
+      image: "/fun.png",
+      year: "2025",
+      description:
+        "Just a fun digital portfolio (not so technical!) documenting my Chinese language learning journey through stories, reflections, and cultural experiences.",
+      links: {
+        demo: "https://sites.google.com/bu.edu/bao-zan-jessica-nguyen/%E4%B8%BB%E9%A1%B5",
+      },
+    },
+
   ]
 
   const filteredProjects = projects.filter((project) =>
@@ -112,7 +161,7 @@ export default function Projects() {
           transition={{ duration: 0.8, delay: 0.1 }}
           viewport={{ once: true, margin: "-100px" }}
         >
-          a selection of my recent work across different technologies.
+          a selection of my recent work.
         </motion.p>
 
         <motion.div
@@ -202,7 +251,7 @@ export default function Projects() {
                         transition: { delay: index * 0.1 + 0.3 },
                       }}
                     >
-                      <h3 className="text-xl font-medium text-zinc-800 lowercase mb-2">{project.title}</h3>
+                      <h3 className="text-xl font-medium text-zinc-800 mb-2">{project.title}</h3>
                       <p className="text-zinc-600 text-sm mb-4 flex-grow">{project.description}</p>
                       <div className="flex justify-between items-center mt-auto">
                         <motion.span

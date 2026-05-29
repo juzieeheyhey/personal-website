@@ -19,37 +19,37 @@ export default function Experience() {
   const experiences = [
     {
       id: 1,
-      role: "research assistant",
-      company: "BITLab, Boston University",
-      period: "jun 2025-present",
-      description: "reproducing and implementing core methods from cutting-edge research on LLM reasoning vs memorization, aligned with recent findings in LLM evaluation and robustness. developing modular evaluation pipelines using Python, PyTorch, and Hugging Face Transformers to analyze reasoning behavior in large-scale language models.",
+      role: "Research Assistant",
+      company: "BU Interactive Computing Lab",
+      period: "oct - dec 2025",
+      description: "Developed Python workflows for LLM qualitative coding, benchmarking model outputs against human annotations across multiple prompting strategies.",
       skills: ["python", "pytorch", "hugging face transformers", "LLM"]
     },
     {
       id: 2,
-      role: "teaching assistant",
-      company: "boston university department of computer science",
-      period: "2023 - present",
-      description:
-        "facilitate weekly discussion, hold office hours to assist students with analytical and programming assignments, work closely with professors and staff members to design course materials including weekly assignments, exams, and lab exercises.",
-      skills: ["python", "communication"],
-    },
-    {
-      id: 3,
-      role: "software engineer intern",
-      company: "fpt software ho chi minh",
+      role: "Software Engineer Intern",
+      company: "FPT Software Ho Chi Minh City",
       period: "jun-aug, 2024",
       description:
-        "built and maintained an employee performance evaluation web app tool with react frontend and django backend. collaborated with team members to implement user interfaces and improve user experience. ",
+        "Developed backend services with Django, Django REST Framework, and Docker, delivering 15+ REST APIs with 90%+ test coverage for an employee performance evaluation platform used by 50+ users.",
       skills: ["react", "django", "postgres"],
     },
     {
+      id: 3,
+      role: "Teaching Assistant",
+      company: "Boston University Department of Computer Science",
+      period: "sep 2023 - may 2026",
+      description:
+        "Supported 100+ students in Python, debugging, and probability concepts through discussions, office hours, and instructional material development.",
+      skills: ["python", "communication"],
+    },
+    {
       id: 4,
-      role: "software engineer intern",
-      company: "gmd protocol",
+      role: "Software Engineer Intern",
+      company: "GMD Protocol",
       period: "jun-aug, 2023",
       description:
-        "developed an automated hourly news updates telegram chatbot using python and telegram API, deployed smart contracts with solidity",
+        "Developed an automated hourly news updates telegram chatbot using python and telegram API, deployed smart contracts with solidity",
       skills: ["python", "solidity"],
     },
   ]
@@ -58,7 +58,7 @@ export default function Experience() {
     <section className="py-20 bg-gradient-to-br from-blue-50 via-purple-100 to-pink-100" id="experience">
       <motion.div ref={containerRef} style={{ opacity, scale, y }} className="container mx-auto px-4">
         <motion.h2
-          className="text-3xl font-medium tracking-tight lowercase mb-12 text-center text-zinc-800"
+          className="text-3xl font-medium tracking-tight mb-12 text-center text-zinc-800"
           initial={{ opacity: 0, y: -20 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
@@ -131,7 +131,7 @@ export default function Experience() {
                   >
                     <div className="flex justify-between items-start mb-2">
                       <motion.h3
-                        className="text-lg font-medium text-zinc-800 lowercase"
+                        className="text-lg font-medium text-zinc-800 "
                         initial={{ opacity: 0 }}
                         whileInView={{ opacity: 1 }}
                         transition={{ duration: 0.3, delay: index * 0.2 + 0.4 }}
@@ -140,7 +140,7 @@ export default function Experience() {
                         {exp.role}
                       </motion.h3>
                       <motion.span
-                        className="text-sm text-violet-500 lowercase"
+                        className="text-sm text-violet-500 "
                         initial={{ opacity: 0 }}
                         whileInView={{ opacity: 1 }}
                         transition={{ duration: 0.3, delay: index * 0.2 + 0.4 }}
@@ -150,7 +150,7 @@ export default function Experience() {
                       </motion.span>
                     </div>
                     <motion.p
-                      className="text-violet-500 mb-3 lowercase"
+                      className="text-violet-500 mb-3"
                       initial={{ opacity: 0 }}
                       whileInView={{ opacity: 1 }}
                       transition={{ duration: 0.3, delay: index * 0.2 + 0.5 }}
@@ -171,7 +171,7 @@ export default function Experience() {
                       {exp.skills.map((skill, i) => (
                         <motion.span
                           key={i}
-                          className="text-xs bg-violet-100 text-violet-600 px-2 py-1 rounded-full lowercase"
+                          className="text-xs bg-violet-100 text-violet-600 px-2 py-1 rounded-full"
                           initial={{ opacity: 0, scale: 0.8 }}
                           whileInView={{ opacity: 1, scale: 1 }}
                           transition={{

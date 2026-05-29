@@ -233,23 +233,29 @@ export default function Hero() {
           className="max-w-xl"
         >
           <h2 className="text-2xl md:text-3xl font-medium tracking-tight lowercase mb-2">i'm</h2>
-          <h2 className="text-6xl md:text-7xl font-bold tracking-tight lowercase mb-2 text-violet-500">
-            jessica nguyen
+          <h2 className="text-6xl md:text-7xl font-bold tracking-tight mb-2 text-violet-500">
+            Tram Nguyen
           </h2>
           <h3 className="text-2xl md:text-3xl font-medium tracking-tight lowercase mb-6 text-zinc-600">
-            software developer
+            Software Engineer & AI/ML Enthusiast
           </h3>
 
           <p className="text-zinc-600 mb-6 leading-relaxed">
-            originally from Vietnam, i'm a passionate computer science student at Boston University and an aspriring software developer currently based in Boston. with hands-on experience in full-stack development and a strong interest in AI/ML, i enjoy learning new technologies and collaborating with others to create meaningful impact.
+            though most people know me as Jessica. i'm a recent Computer Science graduate from Boston University, and currently based in Ho Chi Minh City, Vietnam. my experience spans full-stack software development, machine learning, and NLP, with projects ranging from web applications and backend systems to LLM evaluation and multi-agent AI systems.
           </p>
 
           <p className="text-zinc-600 mb-8 leading-relaxed">
-            outside of tech, i'm a home café enthusiast—i enjoy making espresso and matcha. here's my hot take: i actually don't like hot drinks!
+            i'm particularly interested in building AI that is both useful and responsible. long term, i hope to contribute to responsible AI research and develop products that create meaningful impact without sacrificing trust, safety, or accessibility. outside of tech, i'm a home café enthusiast who enjoys making espresso and matcha—though my controversial opinion is that i prefer them iced.
+
           </p>
 
           <div className="flex justify-center gap-4 text-sm text-violet-500">
-            <a href="/resume.pdf" className="flex items-center gap-1 hover:text-violet-700 transition-colors">
+            <a
+              href="/resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-1 hover:text-violet-700 transition-colors"
+            >
               view resume <ArrowRight size={16} />
             </a>
           </div>
